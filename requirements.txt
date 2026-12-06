@@ -1,0 +1,9 @@
+numpy==2.2.6
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==3.0.2
+shap==0.48.0
+streamlit==1.45.1
+altair==5.5.0
+joblib==1.5.1
+openai==1.86.0
